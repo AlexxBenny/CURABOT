@@ -26,4 +26,4 @@ To run this project, you need to have Android Studio installed on your machine.
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/cyriac-pullan/CURABOT.git
+   git clone https://github.com/AlexxBenny/CURABOT.git
